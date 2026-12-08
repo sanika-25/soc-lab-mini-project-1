@@ -452,23 +452,6 @@ The lab demonstrates the importance of continuous monitoring, access control, se
 
 ---
 
-## 11. Project Structure
-
-```text
-soc-lab-mini-project/
-│
-├── README.md
-│
-└── screenshots/
-    ├── 01-os-version.png
-    ├── 03-network-initial.png
-    ├── 06-services.png
-    ├── 08-ufw-rules.png
-    ├── 16-auditd-event.png
-    └── 17-snapshot.png
-```
-
----
 
 ## Disclaimer
 
