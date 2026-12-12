@@ -51,17 +51,7 @@ free -h
 df -h
 ```
 
-### Evidence
 
-**Figure 1: Kali Linux Version and Kernel**
-
-![OS Version](screenshots/01-os-version.png)
-
-**Figure 2: Initial Network Configuration**
-
-![Network Configuration](screenshots/03-network-initial.png)
-
----
 
 ## 3. Security Tools Installed
 
@@ -95,11 +85,7 @@ sudo systemctl status ssh
 
 ### Evidence
 
-**Figure 3: Security Services Status**
 
-![Services](screenshots/06-services.png)
-
----
 
 ## 4. System Hardening
 
@@ -161,9 +147,6 @@ sudo ufw status verbose
 - SSH connections are permitted.
 - Only explicitly allowed incoming traffic is accepted.
 
-**Evidence:**
-
-![UFW Configuration](screenshots/08-ufw-rules.png)
 
 ### 4.3 User and Privilege Management
 
@@ -244,9 +227,7 @@ sudo userdel soc-test-user
 
 **Validation Status:** Update after checking the audit logs.
 
-**Evidence:**
 
-![Auditd Event](screenshots/16-auditd-event.png)
 
 ### 5.2 File Permission Validation
 
